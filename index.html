@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XAVANHAN - Toko Sepatu Basket Original</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#111827',
+                        secondary: '#DC2626',
+                        accent: '#F59E0B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .card-hover {
+                @apply transition-all duration-300 hover:scale-105 hover:shadow-xl;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-primary text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-2xl font-bold flex items-center gap-2">
+                <i class="fas fa-shoe-prints"></i>
+                <span>XAVANHAN<span class="text-secondary">GANTENG</span></span>
+            </div>
+            
+            <div class="hidden md:flex gap-6 font-medium">
+                <a href="#" class="hover:text-secondary transition-colors">Beranda</a>
+                <a href="#" class="hover:text-secondary transition-colors">Produk</a>
+                <a href="#" class="hover:text-secondary transition-colors">Brand</a>
+                <a href="#" class="hover:text-secondary transition-colors">Diskon</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button class="relative hover:text-secondary transition-colors">
+                    <i class="fas fa-shopping-cart text-xl"></i>
+                    <span class="absolute -top-2 -right-2 bg-secondary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                </button>
+                <button class="md:hidden hover:text-secondary">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-gray-800 text-white py-16">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight">
+                    Mainkan Gaya <br> <span class="text-accent">Dominasi Lapangan</span>
+                </h1>
+                <p class="mt-4 text-gray-300 text-lg">
+                    Koleksi lengkap sepatu basket original dari Nike, Jordan, Adidas, dan lainnya. Dijamin original, garansi resmi, dan pengiriman cepat.
+                </p>
+                <div class="mt-8 flex gap-4">
+                    <a href="#produk" class="bg-secondary hover:bg-red-700 px-8 py-3 rounded-full font-bold transition-all shadow-lg">
+                        BELI SEKARANG
+                    </a>
+                    <a href="#" class="border border-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-primary transition-all">
+                        LIHAT KATALOG
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sepatu Basket" class="rounded-2xl shadow-2xl w-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-10">Brand Populer</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6 justify-items-center">
+                <div class="bg-gray-100 w-full max-w-[180px] h-20 rounded-xl flex items-center justify-center hover:bg-gray-200 cursor-pointer transition-all font-bold text-gray-700">NIKE</div>
+                <div class="bg-gray-100 w-full max-w-[180px] h-20 rounded-xl flex items-center justify-center hover:bg-gray-200 cursor-pointer transition-all font-bold text-gray-700">JORDAN</div>
+                <div class="bg-gray-100 w-full max-w-[180px] h-20 rounded-xl flex items-center justify-center hover:bg-gray-200 cursor-pointer transition-all font-bold text-gray-700">ADIDAS</div>
+                <div class="bg-gray-100 w-full max-w-[180px] h-20 rounded-xl flex items-center justify-center hover:bg-gray-200 cursor-pointer transition-all font-bold text-gray-700">PUMA</div>
+                <div class="bg-gray-100 w-full max-w-[180px] h-20 rounded-xl flex items-center justify-center hover:bg-gray-200 cursor-pointer transition-all font-bold text-gray-700">LI-NING</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section id="produk" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-end mb-10">
+                <h2 class="text-3xl font-bold">Produk Terbaru</h2>
+                <a href="#" class="text-secondary font-medium hover:underline">Lihat Semua <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+                    <div class="h-64 overflow-hidden relative group">
+                        <span class="absolute top-3 left-3 bg-secondary text-white text-xs font-bold px-2 py-1 rounded z-10">HOT</span>
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29fa4793c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Nike Lebron" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Nike LeBron XX</h3>
+                        <p class="text-sm text-gray-500 mb-2">High Performance</p>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="font-bold text-xl text-primary">Rp 2.899.000</span>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+                    <div class="h-64 overflow-hidden relative group">
+                        <img src="https://images.unsplash.com/photo-1605348532774-19d8c74265e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Air Jordan" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Air Jordan 1 Mid</h3>
+                        <p class="text-sm text-gray-500 mb-2">Classic Design</p>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="font-bold text-xl text-primary">Rp 1.750.000</span>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+                    <div class="h-64 overflow-hidden relative group">
+                        <span class="absolute top-3 left-3 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded z-10">BARU</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Nike KD" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Nike KD 15</h3>
+                        <p class="text-sm text-gray-500 mb-2">Lightweight</p>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="font-bold text-xl text-primary">Rp 2.450.000</span>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+                    <div class="h-64 overflow-hidden relative group">
+                        <img src="https://images.unsplash.com/photo-1600185365920-369393c12141?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Adidas Dame" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Adidas Dame 8</h3>
+                        <p class="text-sm text-gray-500 mb-2">Best Grip</p>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="font-bold text-xl text-primary">Rp 1.999.000</span>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">HoopsHub</h4>
+                    <p class="text-gray-400">Toko sepatu basket terpercaya sejak 2020. Menyediakan produk original dengan harga terbaik.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Menu</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Cara Belanja</a></li>
+                        <li><a href="#" class="hover:text-white">Pengiriman</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i> 0812-xxxx-xxxx</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@hoopshub.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Ikuti Kami</h4>
+                    <div class="flex gap-4 text-xl">
+                        <a href="#" class="hover:text-secondary transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-secondary transition-colors"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="hover:text-secondary transition-colors"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 text-center text-gray-500">
+                <p>&copy; 2026 XAVANHAN. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
